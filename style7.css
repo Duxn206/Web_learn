@@ -1,0 +1,9 @@
+button:hover{
+    background-color: red;
+}
+button:active{
+    background-color: green;
+}
+li:nth-child(3n){
+    color: red;
+}

@@ -1,0 +1,16 @@
+#box1{
+    border: 1px solid black;
+    width: 200px;
+    height: 200px;
+    background-color: lightblue; 
+    position: absolute;
+    top: 50px;
+    left:100px;
+}
+#box2{
+    border: 1px solid black;
+    width: 200px;
+    height: 200px;
+    background-color: lightgreen;
+    
+}
